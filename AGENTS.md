@@ -24,5 +24,5 @@ Read [README.md](README.md) for the sources, licence notes and how each collecti
 ## 3. Conventions
 
 - **Tooling & commits:** use `mise` (never `nvm`) for tools, Conventional Commits, and run the `local-change-review` skill before every commit.
-- **Pull requests:** squash-merged, with a Conventional Commits title ending in the head branch in square brackets. The `default` ruleset requires a PR, resolved review threads and a passing `checks` job. Repository settings follow the org rules in `.github/AGENTS-base.md` §3.
+- **Pull requests:** squash-merged, with a Conventional Commits title ending in the head branch in square brackets. The `default` ruleset requires a PR, resolved review threads and a passing `checks` job. Repository settings follow §3 of [`AGENTS-base.md`](https://github.com/winmetta/.github/blob/main/AGENTS-base.md) in the `winmetta/.github` repository.
 - **Docs formatting:** `FONTS.md` disables markdownlint `MD033` for inline HTML, and its tables are wide. Keep that style when editing it. CI does not lint Markdown.

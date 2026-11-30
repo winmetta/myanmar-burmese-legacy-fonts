@@ -1,0 +1,15 @@
+# Dependabot opens monthly, grouped PRs for GitHub Actions. The repository holds
+# font files and documentation only, so no package ecosystem is listed.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: monthly
+      time: '05:00'
+      timezone: America/Los_Angeles
+    commit-message:
+      prefix: ci
+    groups:
+      actions:
+        patterns: ['*']
